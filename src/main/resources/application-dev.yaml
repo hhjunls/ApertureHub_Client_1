@@ -3,7 +3,7 @@ spring:
     driver-class-name: com.mysql.cj.jdbc.Driver
     url: "jdbc:mysql://localhost:3307/aperturehub?characterEncoding=utf8&connectionTimeZone=Asia/Shanghai"
     username: root
-    password: "20061116dd8SB*"
+    password: 20061116dd8SB*
     hikari:
       connection-init-sql: "SET time_zone = '+08:00'"
   sql:
